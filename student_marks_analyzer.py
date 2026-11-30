@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 # STEP 1: LOAD DATASET
 # ==================================
 
-df = pd.read_csv('data/student_marks.csv')
+df = pd.read_csv('Student Marks Analyzer/data/student_marks.csv')
 
 print("Complete Dataset:")
 print(df)
@@ -129,7 +129,7 @@ plt.ylabel('Total Marks')
 plt.xticks(rotation=45)
 plt.grid(axis='y', alpha=0.3)
 plt.tight_layout()
-plt.savefig('charts/student_marks.png')
+plt.savefig('Student Marks Analyzer/charts/student_marks.png')
 plt.show()
 
 
@@ -145,7 +145,7 @@ plt.pie(
 )
 
 plt.title('Pass vs Fail')
-plt.savefig('charts/pass_fail.png')
+plt.savefig('Student Marks Analyzer/charts/pass_fail.png')
 plt.show()
 
 
@@ -168,7 +168,7 @@ plt.xticks(rotation=45)
 plt.legend()
 plt.grid(alpha=0.3)
 plt.tight_layout()
-plt.savefig('charts/student_performance.png')
+plt.savefig('Student Marks Analyzer/charts/student_performance.png')
 plt.show()
 
 
@@ -183,7 +183,7 @@ plt.ylabel('Average Marks')
 
 plt.grid(axis='y', alpha=0.3)
 plt.tight_layout()
-plt.savefig('charts/subject_average.png')
+plt.savefig('Student Marks Analyzer/charts/subject_average.png')
 plt.show()
 
 
